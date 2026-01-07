@@ -1,0 +1,52 @@
+﻿@model PetDay.Models.Refugio
+
+@{
+    ViewBag.Title = "Details";
+}
+
+<h2>Details</h2>
+
+<div>
+    <h4>Refugio</h4>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>
+            @Html.DisplayNameFor(model => model.nombreRefugio)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.nombreRefugio)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.direccionRefugio)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.direccionRefugio)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.telefonoRefugio)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.telefonoRefugio)
+        </dd>
+
+    </dl>
+</div>
+<p>
+
+    @if (User.IsInRole("Admin"))
+    {
+        @Html.ActionLink("Volver al listado", "IndexAdmin", "Refugios")
+        @: |
+        @Html.ActionLink("Editar", "Edit", new { id = Model.idRefugio })
+    }
+    else
+    {
+        @Html.ActionLink("Volver al listado", "Index", "Refugios")
+    }
+
+</p>

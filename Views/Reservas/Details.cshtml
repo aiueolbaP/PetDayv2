@@ -1,0 +1,58 @@
+﻿@model PetDay.Models.Reserva
+
+@{
+    ViewBag.Title = "Details";
+}
+
+<h2>Details</h2>
+
+<div>
+    <h4>Reserva</h4>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>
+            @Html.DisplayNameFor(model => model.Mascota.nombreMascota)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Mascota.nombreMascota)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.Usuario.nombreUser)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Usuario.nombreUser)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.fecha)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.fecha)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.duracionHoras)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.duracionHoras)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.observaciones)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.observaciones)
+        </dd>
+
+    </dl>
+</div>
+<p>
+    @Html.ActionLink("Edit", "Edit", new { id = Model.idReserva }) |
+    @Html.ActionLink("Back to List", "Index")
+</p>

@@ -1,0 +1,93 @@
+﻿/* ================================
+   PetHours – Tema amigable con mascotas
+   ================================ */
+
+:root {
+    --ph-primary: #3b82f6;
+    --ph-secondary: #22c55e;
+    --ph-accent: #f59e0b;
+    --ph-bg: #f0fdf4; /* Verde muy suave */
+    --ph-card: #ffffff;
+    --ph-text: #1f2937;
+    --ph-muted: #6b7280;
+}
+
+/* Fondo general */
+body {
+    background: radial-gradient(circle at 10% 10%, rgba(34,197,94,0.08), transparent 40%), radial-gradient(circle at 90% 20%, rgba(59,130,246,0.08), transparent 40%), radial-gradient(circle at 50% 90%, rgba(245,158,11,0.08), transparent 40%), var(--ph-bg);
+}
+
+/* Header */
+.sobre-header {
+    background: linear-gradient(135deg, #ecfeff, #f0fdf4);
+    position: relative;
+}
+
+    /* Paw watermark */
+    .sobre-header::after {
+        content: "🐾";
+        position: absolute;
+        right: 1.5rem;
+        bottom: 1rem;
+        font-size: 4rem;
+        opacity: 0.12;
+        pointer-events: none;
+    }
+
+/* Logo */
+.logo-ph {
+    font-size: 2.2rem;
+}
+
+    .logo-ph i {
+        transform: rotate(-12deg);
+    }
+
+/* Iconos en títulos */
+.card-sobre h2 i,
+#equipo h2 i,
+#contacto h2 i {
+    color: var(--ph-primary);
+}
+
+/* Tarjetas */
+.card-sobre {
+    background: linear-gradient(180deg, #ffffff, #f8fafc);
+}
+
+    /* Lista con iconos de huella */
+    .card-sobre ul li {
+        list-style: none;
+        position: relative;
+        padding-left: 1.5rem;
+    }
+
+        .card-sobre ul li::before {
+            content: "🐾";
+            position: absolute;
+            left: 0;
+            top: 0;
+            font-size: .9rem;
+            opacity: 0.7;
+        }
+
+/* Botones */
+.cta .btn-primary {
+    background: linear-gradient(135deg, var(--ph-primary), #60a5fa);
+    border: none;
+}
+
+.cta .btn-outline-primary {
+    border-radius: 999px;
+}
+
+/* Testimonios */
+.testimony {
+    background: linear-gradient(135deg, #f0fdf4, #ecfeff);
+}
+
+/* Secciones finales */
+#equipo,
+#contacto {
+    border: 2px dashed rgba(34,197,94,0.25);
+}

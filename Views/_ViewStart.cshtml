@@ -1,0 +1,5 @@
+﻿@{
+    Layout = User.IsInRole("Admin")
+        ? "~/Views/Shared/_LayoutAdmin.cshtml"
+        : "~/Views/Shared/_LayoutUser.cshtml";
+}

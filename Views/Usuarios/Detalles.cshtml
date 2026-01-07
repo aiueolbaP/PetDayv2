@@ -1,0 +1,61 @@
+﻿@model PetDay.Models.Usuario
+
+@{
+    ViewBag.Title = "Mi Cuenta";
+}
+
+<h2>Información</h2>
+
+<div>
+    <h4>Usuario</h4>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>
+            <h4 style="font-weight: bold">Nombre</h4>
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.nombreUser)
+        </dd>
+
+        <dt>
+            <h4 style="font-weight: bold">Apellido</h4>
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.apellidoUser)
+        </dd>
+
+        <dt>
+            <h4 style="font-weight: bold">Correo</h4>
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.emailUser)
+        </dd>
+
+        <dt>
+            <h4 style="font-weight: bold">Teléfono</h4>
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.telefonoUser)
+        </dd>
+
+        <dt>
+            <h4 style="font-weight: bold">Nro. Identificación</h4>
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.cedulaUser)
+        </dd>
+
+    </dl>
+</div>
+<p>
+    @Html.ActionLink("Editar", "Edit", new { id = Model.idUser }) |
+
+    @(User.IsInRole("Admin") ? Html.ActionLink("Volver al Panel de Administración", "IndexAdmin", "Home") :
+    Html.ActionLink("De vuelta al Inicio", "IndexUsuario", "Home"))
+</p>
+

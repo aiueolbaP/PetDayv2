@@ -1,0 +1,70 @@
+﻿@model IEnumerable<PetDay.Models.Mascota>
+
+@{
+    ViewBag.Title = "Mascotas";
+}
+
+<h2>Mascotas Disponibles</h2>
+
+<table class="table">
+    <tr>
+        <th>
+            <h4> Nombre de la mascota</h4>
+        </th>
+        <th>
+            <h4> Raza</h4>
+        </th>
+        <th>
+            <h4> Edad </h4>
+        </th>
+        <th>
+            <h4> Refugio </h4>
+        </th>
+        <th>
+            <h4> Historial </h4>
+        </th>
+        <th>
+            <h4> Temperamento </h4>
+        </th>
+        <th>
+            <h4> Disponibilidad </h4>
+        </th>
+        <th></th>
+    </tr>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.nombreMascota)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.razaMascota)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.edadMascota)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Refugio.nombreRefugio)
+            </td>
+            <td>
+                @if (!string.IsNullOrEmpty(item.historialMedico))
+                {
+                    <a href="@Url.Content(item.historialMedico)" target="_blank">
+                        Ver documento de vacunas
+                    </a>
+                }
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.temperamento)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.disponible)
+            </td>
+            <td>
+                @Html.ActionLink("Details", "Details", new { id = item.idMascota })
+            </td>
+        </tr>
+    }
+
+</table>

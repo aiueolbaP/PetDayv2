@@ -1,0 +1,108 @@
+﻿
+@{
+    ViewBag.Title = "Inicio";
+    Layout = "~/Views/Shared/_LayoutUser.cshtml";
+}
+
+<div class="sobre-container">
+
+    <header class="sobre-header d-flex align-items-center gap-3 mb-4">
+        <div class="logo-ph">
+            <i class="bi bi-paw-fill"></i>
+        </div>
+        <div>
+            <h1>PetDay — Compañía con mascotas por horas</h1>
+            <p class="lead">
+                Alquiler responsable de mascotas por unas horas para paseos, compañía y desestrés.
+                Ideal para quienes quieren la alegría de un animal sin la responsabilidad diaria.
+            </p>
+        </div>
+    </header>
+
+    <section class="grid-sobre">
+
+        <!-- Misión -->
+        <article class="card-sobre">
+            <span class="chip">Nuestra misión</span>
+            <h2><i class="bi bi-heart-fill me-2"></i>Brindar bienestar a personas y animales</h2>
+            <p>
+                Creemos que los beneficios emocionales y físicos de la compañía animal deben
+                ser accesibles aun cuando las circunstancias personales impidan tener una mascota
+                permanente.
+            </p>
+            <h3>Valores</h3>
+            <ul>
+                <li>Bienestar animal como prioridad.</li>
+                <li>Transparencia y confianza con nuestros usuarios.</li>
+                <li>Profesionalismo y cuidado en cada encuentro.</li>
+            </ul>
+        </article>
+
+        <!-- Cómo funciona -->
+        <article class="card-sobre">
+            <h2><i class="bi bi-clock-history me-2"></i>¿Cómo funciona?</h2>
+            <ol>
+                <li><strong>Elige</strong> la mascota y el tipo de experiencia.</li>
+                <li><strong>Reserva</strong> por horas desde la plataforma.</li>
+                <li><strong>Encuentro seguro:</strong> un cuidador certificado acompaña la mascota.</li>
+                <li><strong>Disfruta</strong> tu tiempo con la mascota.</li>
+            </ol>
+
+            <div class="cta mt-3">
+                <a class="btn btn-primary" asp-controller="Reservas" asp-action="Crear">Reservar ahora</a>
+                <a class="btn btn-outline-primary" asp-controller="Home" asp-action="FAQ">Preguntas frecuentes</a>
+            </div>
+        </article>
+
+        <!-- Seguridad -->
+        <article class="card-sobre">
+            <h2><i class="bi bi-shield-check me-2"></i>Seguridad y bienestar</h2>
+            <p>Nuestras mascotas y cuidadores pasan por un proceso de selección y control sanitario.</p>
+            <ul>
+                <li>Vacunas y estado de salud verificado.</li>
+                <li>Cuidadores certificados.</li>
+                <li>Revisión del lugar y condiciones del encuentro.</li>
+            </ul>
+            <p class="mt-2">
+                <strong>Compromiso ético:</strong> no fomentamos el uso excesivo de animales.
+            </p>
+        </article>
+
+        <!-- Testimonios -->
+        <article class="card-sobre">
+            <h2><i class="bi bi-chat-quote-fill me-2"></i>Testimonios</h2>
+            <p class="testimony">"Una tarde increíble con Luna; me ayudó a relajarme." — Mariana G.</p>
+            <p class="testimony">"Profesionales y atentos. Recomendado." — José M.</p>
+
+            <h3 class="mt-3">¿Quieres dejar tu experiencia?</h3>
+            <p>Visita la sección de contacto para enviarnos tu opinión.</p>
+        </article>
+
+    </section>
+
+    <section class="card-sobre mt-4" id="equipo">
+        <h2><i class="bi bi-people-fill me-2"></i>Nuestro equipo</h2>
+        <p>
+            Somos un equipo de amantes de los animales, veterinarios colaboradores y cuidadores
+            certificados.
+        </p>
+        <ul>
+            <li><strong>Coordinación:</strong> reservas y soporte al cliente.</li>
+            <li><strong>Equipo técnico:</strong> controles sanitarios.</li>
+            <li><strong>Red de cuidadores:</strong> personal verificado.</li>
+        </ul>
+    </section>
+
+    <section class="card-sobre mt-4" id="contacto">
+        <h2><i class="bi bi-envelope-heart me-2"></i>Contacto</h2>
+        <p>
+            Escríbenos a <strong>hola@pethours.example</strong> o usa el formulario de contacto.
+        </p>
+        <p class="text-muted mt-1">
+            PetHours no ofrece adopciones permanentes.
+        </p>
+    </section>
+
+</div>
+
+

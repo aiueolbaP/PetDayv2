@@ -1,0 +1,70 @@
+﻿@model IEnumerable<PetDay.Models.Usuario>
+
+@{
+    ViewBag.Title = "Index";
+    Layout = "~/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<h2>Index</h2>
+
+<p>
+    @Html.ActionLink("Create New", "Create")
+</p>
+<table class="table">
+    <tr>
+        <th>
+            <h4> Nombre </h4>
+        </th>
+
+        <th>
+            <h4> Apellido </h4>
+        </th>
+        <th>
+            <h4> Correo </h4>
+        </th>
+        <th>
+            <h4> Teléfono </h4>
+        </th>
+        <th>
+            <h4> Cédula </h4>
+        </th>
+        <th>
+            <h4> Documento Vacunas </h4>
+        </th>
+        <th>
+            <h4> Preferencias </h4>
+        </th>
+        <th>
+            <h4> Activo </h4>
+        </th>
+        <th></th>
+    </tr>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.nombreUser)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.apellidoUser)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.emailUser)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.telefonoUser)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.cedulaUser)
+            </td>
+            <td>
+                @Html.ActionLink("Editar", "Edit", new { id = item.idUser }) |
+                @Html.ActionLink("Detalles", "Details", new { id = item.idUser }) |
+                @Html.ActionLink("Administrar", "EditAdmin", new { id = item.idUser }) |
+                @Html.ActionLink("Eliminar", "Delete", new { id = item.idUser })
+            </td>
+        </tr>
+    }
+
+</table>

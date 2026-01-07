@@ -1,0 +1,42 @@
+﻿@model IEnumerable<PetDay.Models.Refugio>
+
+@{
+    ViewBag.Title = "Refugios";
+}
+
+<h2>Refugios Asociados</h2>
+
+<table class="table">
+    <tr>
+        <th>
+            <h4> Nombre del Refugio</h4>
+        </th>
+        <th>
+            <h4> Dirección </h4>
+        </th>
+        <th>
+            <h4> Teléfono</h4>
+        </th>
+        <th></th>
+    </tr>
+
+@foreach (var item in Model) {
+    <tr>
+        <td>
+            @Html.DisplayFor(modelItem => item.nombreRefugio)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.direccionRefugio)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.telefonoRefugio)
+        </td>
+        <td>
+
+            @Html.ActionLink("Details", "Details", new { id=item.idRefugio })
+
+        </td>
+    </tr>
+}
+
+</table>

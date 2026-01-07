@@ -1,0 +1,72 @@
+﻿@model PetDay.Models.Usuario
+
+@{
+    ViewBag.Title = "Delete";
+}
+
+<h2>Delete</h2>
+
+<h3>Are you sure you want to delete this?</h3>
+<div>
+    <h4>Usuario</h4>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>
+            @Html.DisplayNameFor(model => model.nombreUser)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.nombreUser)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.apellidoUser)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.apellidoUser)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.emailUser)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.emailUser)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.passUser)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.passUser)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.telefonoUser)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.telefonoUser)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.cedulaUser)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.cedulaUser)
+        </dd>
+
+    </dl>
+
+    @using (Html.BeginForm()) {
+        @Html.AntiForgeryToken()
+
+        <div class="form-actions no-color">
+            <input type="submit" value="Delete" class="btn btn-default" /> |
+            @Html.ActionLink("Back to List", "Index")
+        </div>
+    }
+</div>

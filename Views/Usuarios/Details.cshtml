@@ -1,0 +1,58 @@
+﻿@model PetDay.Models.Usuario
+
+@{
+    ViewBag.Title = "Details";
+}
+
+<h2>Details</h2>
+
+<div>
+    <h4>Usuario</h4>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>
+            <h4 style="font-weight: bold">Nombre</h4>
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.nombreUser)
+        </dd>
+
+        <dt>
+            <h4 style="font-weight: bold">Apellido</h4>
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.apellidoUser)
+        </dd>
+
+        <dt>
+            <h4 style="font-weight: bold">Correo</h4>
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.emailUser)
+        </dd>
+
+        <dt>
+            <h4 style="font-weight: bold">Teléfono</h4>
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.telefonoUser)
+        </dd>
+
+        <dt>
+            <h4 style="font-weight: bold">Nro. Identificación</h4>
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.cedulaUser)
+        </dd>
+
+    </dl>
+</div>
+<p>
+    @Html.ActionLink("Edit", "Edit", new { id = Model.idUser }) |
+    @Html.ActionLink("Back to List", "Index")
+</p>

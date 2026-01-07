@@ -1,0 +1,89 @@
+﻿@model PetDay.Models.Mascota
+
+@{
+    ViewBag.Title = "Details";
+}
+
+<h2>Details</h2>
+
+<div>
+    <h4>Mascota</h4>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>
+            @Html.DisplayNameFor(model => model.nombreMascota)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.nombreMascota)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.razaMascota)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.razaMascota)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.edadMascota)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.edadMascota)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.idRefugio)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.idRefugio)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.historialMedico)
+        </dt>
+
+        <dd>
+            @if (!string.IsNullOrEmpty(Model.historialMedico))
+            {
+                <a href="@Url.Content(Model.historialMedico)" target="_blank">
+                    Ver documento de vacunas
+                </a>
+            }
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.temperamento)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.temperamento)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.disponible)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.disponible)
+        </dd>
+
+    </dl>
+</div>
+<p>
+
+    @if (User.IsInRole("Admin"))
+    {
+        @Html.ActionLink("Volver al listado", "IndexAdmin", "Mascotas")
+        @: |
+        @Html.ActionLink("Editar", "Edit", new { id = Model.idMascota })
+    }
+    else
+    {
+        @Html.ActionLink("Volver al listado", "Index", "Mascotas")
+    }
+
+</p>
